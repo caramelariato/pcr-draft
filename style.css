@@ -1,0 +1,837 @@
+
+@font-face {
+  font-family: "Anja Eliane";
+  src: url("assets/fonts/AnjaEliane.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Riffic";
+  src: url("assets/fonts/RifficFreeBold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Aller";
+  src: url("assets/fonts/Aller.ttf") format("truetype");
+}
+
+:root {
+  --pink: #FF95CB;
+  --light-pink: #FFF0F7;
+  --background: #FFFAFC;
+  --white: #FFFFFF;
+  --dark: #46333F;
+  --muted: #987E8C;
+  --border: #F5DCE9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--dark);
+  font-family: "Aller", sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+/* NAVIGATION */
+
+.navbar {
+  height: 76px;
+  padding: 0 9%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  font-family: "Riffic", sans-serif;
+  font-size: 25px;
+  color: var(--pink);
+}
+
+.logo span {
+  color: var(--dark);
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.nav-links a:hover {
+  color: var(--pink);
+}
+
+/* HERO */
+
+.hero {
+  min-height: 490px;
+  padding: 100px 20px 90px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  background: var(--light-pink);
+}
+
+.eyebrow, .section-label, .small-label {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--pink);
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-family: "Riffic", sans-serif;
+  font-size: clamp(55px, 9vw, 100px);
+  line-height: 1.25;
+  margin: 15px 0;
+}
+
+.hero h1 span {
+  color: var(--pink);
+}
+
+.hero > p {
+  max-width: 490px;
+  margin: 0 auto 30px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.main-button {
+  display: inline-block;
+  background: var(--pink);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-size: 13px;
+  transition: 0.25s;
+}
+
+.main-button:hover {
+  background: #F47FB9;
+  transform: translateY(-3px);
+}
+
+.hero-decoration {
+  position: absolute;
+  right: 12%;
+  top: 25%;
+  font-size: 65px;
+  color: #FFD0E6;
+  transform: rotate(15deg);
+}
+
+.hero-note {
+  display: block;
+  margin-top: 50px;
+  color: #C49CAF;
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+  padding: 90px 12%;
+}
+
+.section h2 {
+  font-family: "Riffic", sans-serif;
+  font-size: clamp(30px, 5vw, 43px);
+  margin: 10px 0 20px;
+}
+
+.intro > p, .section-description {
+  max-width: 690px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* FACT CARD */
+
+.fact-card {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 22px;
+  margin-top: 30px;
+}
+
+.fact-icon {
+  font-size: 30px;
+  color: var(--pink);
+}
+
+.fact-card strong {
+  color: var(--pink);
+  font-family: "Riffic", sans-serif;
+}
+
+.fact-card p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* SIMULATOR */
+
+.sim-section {
+  background: #FFF4F9;
+}
+
+.simulator {
+  max-width: 750px;
+  margin: 35px auto 0;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 30px;
+  box-shadow: 0 12px 35px rgba(255,149,203,0.09);
+}
+
+.sim-top, .progress-heading {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+.temperature-card {
+  text-align: center;
+  background: var(--light-pink);
+  border-radius: 16px;
+  padding: 25px;
+  margin: 25px 0;
+}
+
+.temperature {
+  font-family: "Riffic", sans-serif;
+  font-size: 70px;
+  color: var(--pink);
+  line-height: 1.3;
+}
+
+.temperature span:last-child {
+  font-size: 25px;
+}
+
+.temp-line, .progress-track {
+  height: 7px;
+  background: #F5DCE9;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 15px 0;
+}
+
+#temp-progress, #progress-bar {
+  height: 100%;
+  width: 95%;
+  background: var(--pink);
+  border-radius: 10px;
+  transition: width 0.5s;
+}
+
+#stage-status {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--muted);
+}
+
+/* DNA VISUAL */
+
+.dna-visual {
+  min-height: 160px;
+  background: #FFFAFC;
+  border: 1px dashed #F3C5DC;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 20px 0;
+  overflow: hidden;
+}
+
+.dna-strand {
+  background: var(--pink);
+  color: white;
+  border-radius: 30px;
+  padding: 7px 25px;
+  font-size: 13px;
+  letter-spacing: 5px;
+  transition: 0.5s;
+}
+
+.strand-two {
+  background: #F6BEDA;
+  color: #714A61;
+}
+
+.dna-visual.separated .strand-one {
+  transform: translateX(-30px);
+}
+
+.dna-visual.separated .strand-two {
+  transform: translateX(30px);
+}
+
+.dna-visual.annealed .strand-one,
+.dna-visual.annealed .strand-two {
+  transform: translateX(0);
+}
+
+.dna-label {
+  font-size: 10px;
+  color: var(--muted);
+}
+
+/* STAGE BUTTONS */
+
+.stage-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.stage-button {
+  background: #FFF7FB;
+  color: var(--muted);
+  padding: 14px 5px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  font-size: 11px;
+  transition: 0.2s;
+}
+
+.stage-button span {
+  display: block;
+  color: var(--pink);
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.stage-button.active {
+  background: var(--pink);
+  color: white;
+  border-color: var(--pink);
+}
+
+.stage-button.active span {
+  color: white;
+}
+
+/* STAGE INFORMATION */
+
+.stage-info {
+  background: #FFFAFC;
+  padding: 22px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+}
+
+.stage-info h3 {
+  font-family: "Riffic", sans-serif;
+  color: var(--pink);
+  font-size: 25px;
+  margin: 7px 0;
+}
+
+.stage-info p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.temperature-note {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+  color: var(--pink);
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* CONTROLS */
+
+.sim-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.secondary-button, .reset-button {
+  background: white;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  padding: 11px 20px;
+  font-size: 12px;
+}
+
+.cycle-controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.complete-button {
+  background: var(--light-pink);
+  color: #D86A9F;
+  border: 1px solid #F3C5DC;
+  padding: 12px 22px;
+  border-radius: 30px;
+  font-size: 12px;
+}
+
+.reset-button:hover, .secondary-button:hover,
+.complete-button:hover {
+  background: #FFE4F1;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* PROGRESS AND RESULTS */
+
+.progress-section {
+  margin-top: 35px;
+}
+
+.progress-track {
+  margin-top: 10px;
+}
+
+#progress-bar {
+  width: 0%;
+}
+
+.results {
+  text-align: center;
+  background: var(--light-pink);
+  border-radius: 15px;
+  padding: 25px;
+  margin-top: 25px;
+}
+
+#copy-count {
+  font-family: "Riffic", sans-serif;
+  color: var(--pink);
+  font-size: 48px;
+}
+
+.results p {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* INGREDIENTS */
+
+.learn-section {
+  background: var(--background);
+}
+
+.ingredient-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.ingredient {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 25px;
+  transition: 0.25s;
+}
+
+.ingredient:hover {
+  transform: translateY(-4px);
+  border-color: var(--pink);
+}
+
+.ingredient > span {
+  font-size: 28px;
+}
+
+.ingredient h3 {
+  font-family: "Riffic", sans-serif;
+  color: var(--pink);
+  margin: 10px 0;
+  font-size: 19px;
+}
+
+.ingredient p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--light-pink);
+  text-align: center;
+  padding: 40px 15px;
+}
+
+footer p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+footer > span {
+  display: block;
+  color: #B99AAA;
+  font-size: 10px;
+  margin-top: 20px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .nav-links {
+    gap: 12px;
+    font-size: 11px;
+  }
+
+  .section {
+    padding: 65px 7%;
+  }
+
+  .simulator {
+    padding: 17px;
+  }
+
+  .stage-buttons {
+    gap: 5px;
+  }
+
+  .stage-button {
+    font-size: 9px;
+  }
+
+  .ingredient-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-decoration {
+    right: 4%;
+    font-size: 40px;
+  }
+
+/* ==============================
+   SIOYA BIO — BOTANICAL THEME
+   ============================== */
+
+.script-accent {
+  font-family: "Anja Eliane", cursive;
+  color: var(--pink);
+  font-size: 22px;
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* HERO */
+
+.botanical-hero {
+  min-height: 540px;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(ellipse at 15% 20%, #FFE0EF 0, transparent 35%),
+    radial-gradient(ellipse at 85% 80%, #FFE5F1 0, transparent 35%),
+    #FFF7FB;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+}
+
+.hero h1 {
+  max-width: 650px;
+}
+
+.hero h1 span {
+  display: block;
+}
+
+.hero-subtitle {
+  margin-top: 35px;
+  color: #C49CAF;
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+.flower {
+  position: absolute;
+  color: #FF95CB;
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.flower-one {
+  top: 12%;
+  left: 12%;
+  font-size: 75px;
+  transform: rotate(-15deg);
+}
+
+.flower-two {
+  top: 18%;
+  right: 13%;
+  font-size: 55px;
+}
+
+.flower-three {
+  bottom: 12%;
+  left: 20%;
+  font-size: 42px;
+}
+
+.hero-bottom-flower {
+  position: absolute;
+  bottom: -30px;
+  right: 15%;
+  font-size: 120px;
+  color: #FFD5E8;
+  opacity: 0.5;
+}
+
+/* ABOUT */
+
+.botanical-about {
+  background: #FFFFFF;
+}
+
+.about-layout {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  align-items: center;
+  gap: 45px;
+  margin-top: 30px;
+}
+
+.about-text p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.about-signature {
+  color: var(--pink);
+  font-family: "Anja Eliane", cursive;
+  font-size: 22px;
+  margin-top: 20px;
+}
+
+.botanical-art {
+  min-height: 260px;
+  background: #FFF0F7;
+  border: 1px solid var(--border);
+  border-radius: 50% 50% 45% 45%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.art-flower {
+  font-size: 100px;
+  color: var(--pink);
+  animation: gentle-float 4s ease-in-out infinite;
+}
+
+.art-small {
+  position: absolute;
+  right: 20%;
+  top: 18%;
+  color: #EFA4C8;
+  font-size: 35px;
+}
+
+.art-caption {
+  font-size: 9px;
+  color: #B68BA1;
+  letter-spacing: 2px;
+}
+
+.art-dna {
+  color: var(--pink);
+  margin-top: 8px;
+}
+
+@keyframes gentle-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+
+/* HEADINGS */
+
+.center-heading {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 35px;
+}
+
+.center-heading p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* SIMULATOR DETAILS */
+
+.sim-section {
+  background:
+    radial-gradient(circle at 5% 10%, #FFE6F1 0, transparent 25%),
+    #FFF7FB;
+}
+
+.simulator {
+  position: relative;
+}
+
+.simulator::before {
+  content: "✿";
+  position: absolute;
+  top: -24px;
+  right: 20px;
+  font-size: 35px;
+  color: var(--pink);
+  background: white;
+  border-radius: 50%;
+  padding: 4px 10px;
+}
+
+.temperature-card {
+  background: linear-gradient(135deg, #FFF0F7, #FFF9FC);
+}
+
+/* FIELD NOTES */
+
+.learn-section {
+  background: #FFFFFF;
+}
+
+.ingredient {
+  position: relative;
+  overflow: hidden;
+  min-height: 180px;
+  background: #FFFAFC;
+}
+
+.ingredient:hover {
+  box-shadow: 0 8px 25px rgba(255,149,203,0.12);
+}
+
+.card-flower {
+  position: absolute;
+  right: 12px;
+  bottom: 5px;
+  color: #FFD2E6;
+  font-size: 40px;
+  opacity: 0.7;
+}
+
+.closing-note {
+  text-align: center;
+  margin-top: 75px;
+  padding: 40px 15px;
+  background: #FFF7FB;
+  border-radius: 20px;
+}
+
+.closing-note > span {
+  color: var(--pink);
+  font-size: 35px;
+}
+
+.closing-note h2 {
+  font-size: 25px;
+}
+
+.closing-note p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* FOOTER */
+
+.footer-flower {
+  color: var(--pink);
+  font-size: 35px;
+  margin-bottom: 5px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .about-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .botanical-art {
+    min-height: 220px;
+  }
+
+  .flower-one {
+    left: 3%;
+    font-size: 45px;
+  }
+
+  .flower-two {
+    right: 3%;
+    font-size: 35px;
+  }
+
+  .flower-three {
+    left: 5%;
+  }
+
+  .hero h1 {
+    font-size: 52px;
+  }
+
+  .closing-note h2 {
+    font-size: 20px;
+  }
+}
+}

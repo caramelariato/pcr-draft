@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Where science blooms. Explore biology with sioya bio.">
+  <title>sioya bio ♡ — where science blooms</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <a href="#" class="logo">sioya bio <span>✿</span></a>
+    <div class="nav-links">
+      <a href="#about">our garden</a>
+      <a href="#simulator">the lab</a>
+      <a href="#learn">field notes</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero botanical-hero">
+    <span class="flower flower-one">✿</span>
+    <span class="flower flower-two">❀</span>
+    <span class="flower flower-three">✽</span>
+
+    <div class="hero-content">
+      <span class="eyebrow">✿ A LITTLE GARDEN OF SCIENCE ✿</span>
+
+      <h1>where science <span>blooms.</span></h1>
+
+      <p>
+        Growing curiosity, exploring discoveries,
+        and making biology a little more beautiful.
+        Welcome to our little corner of science!
+      </p>
+
+      <a href="#simulator" class="main-button">
+        enter our little lab ♡
+      </a>
+
+      <div class="hero-subtitle">
+        BIOLOGY · CURIOSITY · DISCOVERY
+      </div>
+    </div>
+
+    <div class="hero-bottom-flower">❀</div>
+  </header>
+
+  <main>
+
+    <!-- ABOUT -->
+    <section id="about" class="section botanical-about">
+
+      <div class="section-label">01 / OUR LITTLE WORLD ✿</div>
+
+      <div class="about-layout">
+        <div class="about-text">
+          <span class="script-accent">a little introduction...</span>
+
+          <h2>welcome to our garden.</h2>
+
+          <p>
+            Hi! We're two friends with
+            a shared love for biology and all things
+            science. This is our little corner of the
+            internet where we explore scientific ideas,
+            share what we learn, and grow our curiosity
+            together.
+          </p>
+
+          <p>
+            From genetics to synthetic biology,
+            there's always something new to discover.
+          </p>
+
+          <div class="about-signature">
+            with love, sioya ♡
+          </div>
+        </div>
+
+        <div class="botanical-art">
+          <span class="art-flower">✿</span>
+          <span class="art-small">❀</span>
+          <span class="art-caption">GROW · LEARN · DISCOVER</span>
+          <div class="art-dna">〰 ♡ 〰</div>
+        </div>
+      </div>
+
+      <div class="fact-card">
+        <span class="fact-icon">✿</span>
+        <div>
+          <strong>a little reminder!</strong>
+          <p>
+            Science is all about asking questions,
+            exploring possibilities, and never
+            stopping your curiosity.
+          </p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- FEATURED SIMULATOR -->
+    <section id="simulator" class="sim-section section">
+
+      <div class="section-label">02 / THE INTERACTIVE LAB ✿</div>
+
+      <div class="center-heading">
+        <span class="script-accent">let's grow our knowledge...</span>
+        <h2>pcr. in bloom ♡</h2>
+        <p>
+          A closer look at polymerase chain reaction
+          and the science behind DNA amplification.
+        </p>
+      </div>
+
+      <div class="simulator">
+
+        <div class="sim-top">
+          <span>♡ SIOYA BIO RESEARCH LAB</span>
+          <span id="cycle-display">CYCLE 01 / 05</span>
+        </div>
+
+        <div class="temperature-card">
+          <span class="small-label">CURRENT TEMPERATURE</span>
+
+          <div class="temperature">
+            <span id="temperature">95</span><span>°C</span>
+          </div>
+
+          <div class="temp-line">
+            <div id="temp-progress"></div>
+          </div>
+
+          <span id="stage-status">DENATURATION</span>
+        </div>
+
+        <div class="dna-visual" id="dna-visual">
+          <div class="dna-strand strand-one">
+            <span>ATGCCGTA</span>
+          </div>
+
+          <div class="dna-strand strand-two">
+            <span>TACGGCAT</span>
+          </div>
+
+          <div class="dna-label" id="dna-label">
+            double-stranded DNA
+          </div>
+        </div>
+
+        <div class="stage-buttons">
+          <button class="stage-button active" data-stage="0">
+            <span>01</span> Denaturation
+          </button>
+
+          <button class="stage-button" data-stage="1">
+            <span>02</span> Annealing
+          </button>
+
+          <button class="stage-button" data-stage="2">
+            <span>03</span> Extension
+          </button>
+        </div>
+
+        <div class="stage-info">
+          <span class="small-label" id="step-number">STAGE 01</span>
+          <h3 id="stage-title">Denaturation</h3>
+
+          <p id="stage-description">
+            The DNA is heated, causing hydrogen bonds
+            between complementary bases to break.
+            The double-stranded DNA separates into two strands.
+          </p>
+
+          <div class="temperature-note">
+            <span>✿</span>
+            <span id="stage-temp">Approximately 95°C</span>
+          </div>
+        </div>
+
+        <div class="sim-controls">
+          <button id="previous-button" class="secondary-button">
+            ← previous
+          </button>
+
+          <button id="next-button" class="main-button">
+            next stage →
+          </button>
+        </div>
+
+        <div class="cycle-controls">
+          <button id="complete-button" class="complete-button">
+            complete cycle ♡
+          </button>
+
+          <button id="reset-button" class="reset-button">
+            reset
+          </button>
+        </div>
+
+        <div class="progress-section">
+          <div class="progress-heading">
+            <span>YOUR PROGRESS ✿</span>
+            <span id="progress-text">0 / 5 cycles</span>
+          </div>
+
+          <div class="progress-track">
+            <div id="progress-bar"></div>
+          </div>
+        </div>
+
+        <div class="results">
+          <span class="small-label">ESTIMATED DNA COPIES</span>
+          <div id="copy-count">1</div>
+          <p id="copy-caption">Ready to begin your experiment!</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FIELD NOTES -->
+    <section id="learn" class="learn-section section">
+
+      <div class="section-label">03 / OUR FIELD NOTES ✿</div>
+
+      <div class="center-heading">
+        <span class="script-accent">little things we've learned...</span>
+        <h2>the science garden.</h2>
+        <p>
+          Get to know the little building blocks
+          that make molecular biology possible.
+        </p>
+      </div>
+
+      <div class="ingredient-grid">
+
+        <article class="ingredient">
+          <span>🧬</span>
+          <h3>DNA template</h3>
+          <p>The original DNA containing the target sequence.</p>
+          <span class="card-flower">✿</span>
+        </article>
+
+        <article class="ingredient">
+          <span>❀</span>
+          <h3>Primers</h3>
+          <p>Short DNA sequences that mark where copying begins.</p>
+          <span class="card-flower">✿</span>
+        </article>
+
+        <article class="ingredient">
+          <span>♡</span>
+          <h3>Taq polymerase</h3>
+          <p>A heat-stable enzyme that builds new DNA strands.</p>
+          <span class="card-flower">✿</span>
+        </article>
+
+        <article class="ingredient">
+          <span>✽</span>
+          <h3>dNTPs</h3>
+          <p>The nucleotide building blocks used to make new DNA.</p>
+          <span class="card-flower">✿</span>
+        </article>
+
+      </div>
+
+      <div class="closing-note">
+        <span>❀</span>
+        <h2>keep growing, keep discovering.</h2>
+        <p>There's always more to learn in the garden of science.</p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-flower">✿</div>
+    <a href="#" class="logo">sioya bio ♡</a>
+    <p>where science blooms.</p>
+    <span>made with ♡ by sioya · 2026</span>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
